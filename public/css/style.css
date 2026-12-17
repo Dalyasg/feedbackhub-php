@@ -1,0 +1,32 @@
+/* FeedbackHub · Dalia Alotibi */
+:root{--ink:#f7ecf9;--mute:#c9b5d3;--deep:#1e0f27;--rose:#f3d0c1;--copper:#c98a74;--line:rgba(243,208,193,.18);--card:rgba(255,255,255,.06)}
+*{box-sizing:border-box;margin:0}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);background:radial-gradient(900px 500px at 85% -10%,#4a2560,transparent 60%),var(--deep);min-height:100vh;line-height:1.6}
+a{color:var(--rose)}
+header.brand{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid var(--line)}
+header.brand div{flex:1;line-height:1.2}header.brand small{display:block;color:var(--copper);font-size:11px;letter-spacing:1.5px}
+header.brand nav{display:flex;gap:18px}header.brand nav a{text-decoration:none;font-weight:600}
+.wrap{max-width:980px;margin:auto;padding:20px}
+.title{font-size:34px;margin:18px 0 6px;color:var(--rose)}.lead{color:var(--mute);margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:14px}
+.card.ok{border-color:#7fd8b0}.card.err{border-color:#ff8a8a}
+form label{display:block;margin:10px 0;color:var(--mute)}
+select,textarea{width:100%;margin-top:6px;background:rgba(0,0,0,.25);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit}
+fieldset.rate{border:0;padding:8px 0;border-bottom:1px dashed var(--line)}
+fieldset.rate legend{font-weight:600;margin-bottom:6px}fieldset.rate legend small{color:var(--mute);font-weight:400;margin-inline-start:6px}
+fieldset.rate label{display:inline-block;margin:0 4px 0 0}
+fieldset.rate input{position:absolute;opacity:0}
+fieldset.rate span{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);cursor:pointer;transition:.15s}
+fieldset.rate input:checked+span{background:linear-gradient(135deg,var(--rose),var(--copper));color:#2e1739;font-weight:700}
+fieldset.rate input:focus-visible+span{outline:2px solid var(--rose)}
+.btn{display:inline-block;border:0;border-radius:12px;padding:11px 20px;font:inherit;font-weight:700;cursor:pointer;background:linear-gradient(135deg,var(--rose),var(--copper));color:#2e1739;text-decoration:none}
+.count{font-size:12px;color:var(--mute);text-align:end}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.kpi b{font-size:30px;color:var(--rose);display:block}.kpi small{color:var(--mute)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.kpis{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}}
+h2{font-size:17px;margin-bottom:10px;color:var(--mute)}
+.bar{display:grid;grid-template-columns:1.3fr 2fr 40px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+.bar i{height:10px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}.bar u{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--copper),var(--rose));transition:width .9s}
+blockquote{border-inline-start:3px solid var(--copper);padding:6px 12px;margin:10px 0}blockquote cite{display:block;font-size:12px;color:var(--mute);font-style:normal}
+.muted{color:var(--mute)}
+footer.brand{text-align:center;color:var(--mute);font-size:12px;padding:30px}
